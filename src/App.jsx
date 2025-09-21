@@ -4,30 +4,23 @@ import viteLogo from '/vite.svg'
 import './App.css'
 
 function App() {
-  const [count, setCount] = useState(0)
+   const [t, setSomm] = useState(0)
+  const [x , setAge] = useState(0)
+  const [y , sety] = useState(0)
+
+  function somme() {
+     setSomm(y + x);
+  } 
 
   return (
     <>
       <div>
-        <a href="https://vite.dev" target="_blank">
-          <img src={viteLogo} className="logo" alt="Vite logo" />
-        </a>
-        <a href="https://react.dev" target="_blank">
-          <img src={reactLogo} className="logo react" alt="React logo" />
-        </a>
+        <input name="inputx" type='number'  onChange={(x) => setAge(Number(x.target.value))} defaultValue={0} ></input>
+        <input name="inputy" type='number'  onChange={(y) => sety(Number(y.target.value))} defaultValue={0}></input>
+        <button onClick={somme} > Somme </button> 
+        <h4>la Somme = {t} </h4>
       </div>
-      <h1>Vite + React</h1>
-      <div className="card">
-        <button onClick={() => setCount((count) => count + 1)}>
-          count is {count}
-        </button>
-        <p>
-          Edit <code>src/App.jsx</code> and save to test HMR
-        </p>
-      </div>
-      <p className="read-the-docs">
-        Click on the Vite and React logos to learn more
-      </p>
+
     </>
   )
 }
