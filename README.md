@@ -1,4 +1,6 @@
-# Tp1: Calculateur de Somme – React
+# Tp2- Affichage dynamique
 
-Une petite application React qui permet de saisir **deux entiers** et d'afficher leur **somme** en cliquant sur un bouton.
-
+## Objectif
+Cet exercice consiste à créer une page web avec React qui affiche :  
+- La date et l'heure actuelles en utilisant une expression JavaScript.  
+- Un sous-titre stocké dans une variable JSX.
